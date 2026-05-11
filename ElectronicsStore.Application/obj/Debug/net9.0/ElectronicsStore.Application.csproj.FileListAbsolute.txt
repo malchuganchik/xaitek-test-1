@@ -1,0 +1,15 @@
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\bin\Debug\net9.0\ElectronicsStore.Application.deps.json
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\bin\Debug\net9.0\ElectronicsStore.Application.dll
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\bin\Debug\net9.0\ElectronicsStore.Application.pdb
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\bin\Debug\net9.0\ElectronicsStore.Domain.dll
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\bin\Debug\net9.0\ElectronicsStore.Domain.pdb
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\obj\Debug\net9.0\ElectronicsStore.Application.csproj.AssemblyReference.cache
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\obj\Debug\net9.0\ElectronicsStore.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\obj\Debug\net9.0\ElectronicsStore.Application.AssemblyInfoInputs.cache
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\obj\Debug\net9.0\ElectronicsStore.Application.AssemblyInfo.cs
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\obj\Debug\net9.0\ElectronicsStore.Application.csproj.CoreCompileInputs.cache
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\obj\Debug\net9.0\Electron.5F464B11.Up2Date
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\obj\Debug\net9.0\ElectronicsStore.Application.dll
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\obj\Debug\net9.0\refint\ElectronicsStore.Application.dll
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\obj\Debug\net9.0\ElectronicsStore.Application.pdb
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\obj\Debug\net9.0\ref\ElectronicsStore.Application.dll

@@ -1,0 +1,11 @@
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Domain\bin\Debug\net9.0\ElectronicsStore.Domain.deps.json
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Domain\bin\Debug\net9.0\ElectronicsStore.Domain.dll
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Domain\bin\Debug\net9.0\ElectronicsStore.Domain.pdb
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Domain\obj\Debug\net9.0\ElectronicsStore.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Domain\obj\Debug\net9.0\ElectronicsStore.Domain.AssemblyInfoInputs.cache
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Domain\obj\Debug\net9.0\ElectronicsStore.Domain.AssemblyInfo.cs
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Domain\obj\Debug\net9.0\ElectronicsStore.Domain.csproj.CoreCompileInputs.cache
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Domain\obj\Debug\net9.0\ElectronicsStore.Domain.dll
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Domain\obj\Debug\net9.0\refint\ElectronicsStore.Domain.dll
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Domain\obj\Debug\net9.0\ElectronicsStore.Domain.pdb
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Domain\obj\Debug\net9.0\ref\ElectronicsStore.Domain.dll
