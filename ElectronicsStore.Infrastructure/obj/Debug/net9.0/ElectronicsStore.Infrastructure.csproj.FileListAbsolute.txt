@@ -13,3 +13,4 @@ D:\xaitek pro\ElectronicsStore\ElectronicsStore.Infrastructure\obj\Debug\net9.0\
 D:\xaitek pro\ElectronicsStore\ElectronicsStore.Infrastructure\obj\Debug\net9.0\refint\ElectronicsStore.Infrastructure.dll
 D:\xaitek pro\ElectronicsStore\ElectronicsStore.Infrastructure\obj\Debug\net9.0\ElectronicsStore.Infrastructure.pdb
 D:\xaitek pro\ElectronicsStore\ElectronicsStore.Infrastructure\obj\Debug\net9.0\ref\ElectronicsStore.Infrastructure.dll
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Infrastructure\obj\Debug\net9.0\ElectronicsStore.Infrastructure.sourcelink.json

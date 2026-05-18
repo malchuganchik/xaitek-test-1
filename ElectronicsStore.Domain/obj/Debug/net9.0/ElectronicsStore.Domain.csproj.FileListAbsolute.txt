@@ -9,3 +9,4 @@ D:\xaitek pro\ElectronicsStore\ElectronicsStore.Domain\obj\Debug\net9.0\Electron
 D:\xaitek pro\ElectronicsStore\ElectronicsStore.Domain\obj\Debug\net9.0\refint\ElectronicsStore.Domain.dll
 D:\xaitek pro\ElectronicsStore\ElectronicsStore.Domain\obj\Debug\net9.0\ElectronicsStore.Domain.pdb
 D:\xaitek pro\ElectronicsStore\ElectronicsStore.Domain\obj\Debug\net9.0\ref\ElectronicsStore.Domain.dll
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Domain\obj\Debug\net9.0\ElectronicsStore.Domain.sourcelink.json

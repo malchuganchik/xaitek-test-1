@@ -13,3 +13,4 @@ D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\obj\Debug\net9.0\Ele
 D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\obj\Debug\net9.0\refint\ElectronicsStore.Application.dll
 D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\obj\Debug\net9.0\ElectronicsStore.Application.pdb
 D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\obj\Debug\net9.0\ref\ElectronicsStore.Application.dll
+D:\xaitek pro\ElectronicsStore\ElectronicsStore.Application\obj\Debug\net9.0\ElectronicsStore.Application.sourcelink.json
