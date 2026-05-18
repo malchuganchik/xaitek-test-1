@@ -9,7 +9,9 @@
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="9.0.14" />
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.6.1" />
     <ProjectReference Include="..\ElectronicsStore.Application\ElectronicsStore.Application.csproj" />
     <ProjectReference Include="..\ElectronicsStore.Infrastructure\ElectronicsStore.Infrastructure.csproj" />
   </ItemGroup>

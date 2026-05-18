@@ -1,5 +1,6 @@
 using ElectronicsStore.Application.DTOs;
 using ElectronicsStore.Application.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace ElectronicsStore.API.Controllers
@@ -16,18 +17,21 @@ namespace ElectronicsStore.API.Controllers
         }
 
         [HttpGet]
+        [AllowAnonymous]
         public async Task<ActionResult<CatalogDto>> GetCatalog()
         {
             return Ok(await _catalogService.GetCatalogAsync());
         }
 
         [HttpGet("categories")]
+        [AllowAnonymous]
         public async Task<ActionResult<IEnumerable<CategoryDto>>> GetCategories()
         {
             return Ok(await _catalogService.GetCategoriesAsync());
         }
 
         [HttpGet("categories/{categoryId:int}/products")]
+        [AllowAnonymous]
         public async Task<ActionResult<PagedResponseDto<ProductDto>>> GetProductsByCategory(
             int categoryId,
             int page = 1,

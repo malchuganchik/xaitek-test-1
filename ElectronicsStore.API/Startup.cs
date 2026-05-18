@@ -4,10 +4,14 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using ElectronicsStore.Application.Services;
+using ElectronicsStore.Infrastructure.Auth;
 using ElectronicsStore.Infrastructure.Data;
 using ElectronicsStore.Infrastructure.Repositories;
 using ElectronicsStore.Domain.Interfaces;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.IdentityModel.Tokens;
+using System.Text;
 
 public class Startup
 {
@@ -28,10 +32,38 @@ public class Startup
         services.AddScoped<IProductRepository, ProductRepository>();
         services.AddScoped<ICategoryRepository, CategoryRepository>();
         services.AddScoped<IInventoryRepository, InventoryRepository>();
+        services.AddScoped<IUserRepository, UserRepository>();
+        services.AddScoped<ICartRepository, CartRepository>();
+        services.AddScoped<ICartItemRepository, CartItemRepository>();
+        services.AddScoped<IReservationRepository, ReservationRepository>();
+        services.AddScoped<IJwtTokenGenerator, JwtTokenGenerator>();
         services.AddScoped<CatalogService>();
         services.AddScoped<ProductService>();
         services.AddScoped<CategoryService>();
         services.AddScoped<InventoryService>();
+        services.AddScoped<AuthService>();
+        services.AddScoped<CartService>();
+
+        var jwtKey = _configuration["Jwt:Key"] ?? throw new InvalidOperationException("Jwt:Key is not configured.");
+
+        services
+            .AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
+            .AddJwtBearer(options =>
+            {
+                options.TokenValidationParameters = new TokenValidationParameters
+                {
+                    ValidateIssuer = true,
+                    ValidateAudience = true,
+                    ValidateLifetime = true,
+                    ValidateIssuerSigningKey = true,
+                    ValidIssuer = _configuration["Jwt:Issuer"],
+                    ValidAudience = _configuration["Jwt:Audience"],
+                    IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(jwtKey)),
+                    ClockSkew = TimeSpan.Zero
+                };
+            });
+
+        services.AddAuthorization();
 
         services.AddControllers();
         services.AddCors(options =>
@@ -51,6 +83,7 @@ public class Startup
         {
             var dbContext = scope.ServiceProvider.GetRequiredService<ElectronicsStoreDbContext>();
             dbContext.Database.Migrate();
+            AdminUserSeeder.SeedAsync(dbContext).GetAwaiter().GetResult();
         }
 
         if (env.IsDevelopment())
@@ -73,6 +106,7 @@ public class Startup
         app.UseSwagger();
         app.UseSwaggerUI();
 
+        app.UseAuthentication();
         app.UseAuthorization();
 
         app.UseEndpoints(endpoints =>

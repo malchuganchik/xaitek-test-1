@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "fR2ycccmf5s=",
+  "dgSpecHash": "lUBDc62PEBk=",
   "success": true,
   "projectFilePath": "D:\\xaitek pro\\ElectronicsStore\\ElectronicsStore.Application\\ElectronicsStore.Application.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "D:\\Users\\Nikita_O.SERVER-ECONOM\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512"
+  ],
   "logs": []
 }
